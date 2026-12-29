@@ -1,0 +1,6 @@
+{
+  "name": "ELITE TRACKER",
+  "description": "Personal performance, discipline, and income-tracking Progressive Web App. Build discipline. Earn your rank.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
